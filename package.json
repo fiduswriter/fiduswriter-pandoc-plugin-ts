@@ -69,8 +69,8 @@
         "prepare": "husky"
     },
     "dependencies": {
-        "@fiduswriter/books": "^0.2.1",
-        "@fiduswriter/document": "^0.3.39",
+        "@fiduswriter/books": "^0.2.4",
+        "@fiduswriter/document": "^0.3.43",
         "bibliojson": "^4.0.4",
         "downloadjs": "^1.4.7",
         "fwtoolkit": "^1.0.0",
