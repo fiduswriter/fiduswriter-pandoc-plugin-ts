@@ -73,7 +73,7 @@
         "@fiduswriter/document": "^0.3.39",
         "bibliojson": "^4.0.4",
         "downloadjs": "^1.4.7",
-        "fwtoolkit": "^0.2.31",
+        "fwtoolkit": "^1.0.0",
         "pandoc-wasm": "1.0.1"
     },
     "devDependencies": {

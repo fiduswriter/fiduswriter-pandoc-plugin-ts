@@ -26,8 +26,8 @@ importers:
         specifier: ^1.4.7
         version: 1.4.7
       fwtoolkit:
-        specifier: ^0.2.31
-        version: 0.2.31(prosemirror-commands@1.7.2)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+        specifier: ^1.0.0
+        version: 1.0.0(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       pandoc-wasm:
         specifier: 1.0.1
         version: 1.0.1
@@ -1519,6 +1519,17 @@ packages:
     resolution: {integrity: sha512-+zxssz+j9msTG/89XJPlkAtg/eeqy0AWoafBSr0/hOeTyCNhgigvMqIGEMx/Pt8Qn0HZxQo11erBXTaVxWyJqw==}
     peerDependencies:
       prosemirror-commands: ^1.7.0
+      prosemirror-history: ^1.4.0
+      prosemirror-keymap: ^1.2.0
+      prosemirror-model: ^1.23.0
+      prosemirror-state: ^1.4.0
+      prosemirror-view: ^1.37.0
+
+  fwtoolkit@1.0.0:
+    resolution: {integrity: sha512-PaUxiVsTTw/vR8w71dhBrFCyO99m5L6pqFUSPfNTNm9+UN/h3SdDPiiUOnNdx494imm0ZmSKzAxMYZOpYL67YA==}
+    peerDependencies:
+      prosemirror-commands: ^1.7.0
+      prosemirror-gapcursor: ^1.4.1
       prosemirror-history: ^1.4.0
       prosemirror-keymap: ^1.2.0
       prosemirror-model: ^1.23.0
@@ -3927,6 +3938,20 @@ snapshots:
       diff-dom: 5.2.1
       jszip: 3.10.2
       prosemirror-commands: 1.7.2
+      prosemirror-history: 1.5.1
+      prosemirror-keymap: 1.2.3
+      prosemirror-model: 1.25.12
+      prosemirror-state: 1.4.4
+      prosemirror-view: 1.42.6
+      simple-datatables: 10.3.0
+      w3c-keyname: 2.2.8
+
+  fwtoolkit@1.0.0(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6):
+    dependencies:
+      diff-dom: 5.2.1
+      jszip: 3.10.2
+      prosemirror-commands: 1.7.2
+      prosemirror-gapcursor: 1.4.1
       prosemirror-history: 1.5.1
       prosemirror-keymap: 1.2.3
       prosemirror-model: 1.25.12
