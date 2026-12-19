@@ -4,10 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Language: da\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: da\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 msgid "Book cannot be exported due to lack of chapters."
 msgstr "Bogen kan ikke eksporteres på grund af mangel på kapitler."
 
@@ -43,3 +42,4 @@ msgstr "Ukendt filtype"
 
 msgid "Untitled"
 msgstr "Uden titel"
+

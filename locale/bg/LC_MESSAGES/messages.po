@@ -4,10 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Language: bg\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: bg\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 msgid "Book cannot be exported due to lack of chapters."
 msgstr "Книгата не може да бъде експортирана поради липса на глави."
 
@@ -43,3 +42,4 @@ msgstr "Неизвестен тип файл"
 
 msgid "Untitled"
 msgstr "Неозаглавен"
+

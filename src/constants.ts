@@ -15,7 +15,8 @@ export type PandocFormat = [
  *   [label, fileExtensions, pandocFormatName, isBinaryZipFormat]
  */
 export const formats: Array<PandocFormat> = [
-    // ["DOCX", ["docx"], "docx", true],
+    ["DOCX", ["docx"], "docx", true],
+    ["ODT", ["odt"], "odt", true],
     ["LaTeX", ["tex"], "latex", false],
     ["Markdown", ["md"], "markdown", false],
     ["JATS XML", ["xml"], "jats", false],

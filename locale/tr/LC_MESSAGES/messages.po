@@ -4,10 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Language: tr\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 msgid "Book cannot be exported due to lack of chapters."
 msgstr "Bölüm eksikliği nedeniyle kitap ihraç edilemiyor."
 
@@ -43,3 +42,4 @@ msgstr "Bilinmeyen dosya türü"
 
 msgid "Untitled"
 msgstr "Başlıksız"
+

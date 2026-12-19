@@ -4,10 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Language: ko\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 msgid "Book cannot be exported due to lack of chapters."
 msgstr "장이 부족하여 책을 내보낼 수 없습니다."
 
@@ -43,3 +42,4 @@ msgstr "알 수 없는 파일 형식"
 
 msgid "Untitled"
 msgstr "제목 없음"
+

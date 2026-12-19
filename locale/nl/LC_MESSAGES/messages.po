@@ -4,10 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Language: nl\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 msgid "Book cannot be exported due to lack of chapters."
 msgstr "Boek kan niet worden geëxporteerd vanwege gebrek aan hoofdstukken."
 
@@ -43,3 +42,4 @@ msgstr "Onbekend bestandstype"
 
 msgid "Untitled"
 msgstr "Naamloos"
+
